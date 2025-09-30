@@ -27,11 +27,9 @@ form {
   box-sizing: border-box;
   label {
     font-size: 12px;
-    display: flex;
-    align-items: center;
-    flex-direction: row-reverse;
   }
   input[type="text"],
+  textarea,
   input[type="email"],
   input[type="password"] {
     background: #2c2c33;
@@ -66,6 +64,9 @@ form {
     &:hover {
       background: #ba8c03;
     }
+    &:active {
+      background: #ba8c03;
+    }
   }
 }
 app-root {
@@ -88,4 +89,61 @@ app-root {
   box-sizing: border-box;
   background:#151519;
   width: 100%;
+}
+reaction-picker {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  &.disabled-state {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+  
+  border: 1px solid #E5DFCC;
+  border-radius: 10px;
+  .reaction {
+    display: block;
+    padding: 10px 13px;
+    cursor: pointer;
+    &:hover {
+      background-color: rgba(#E5DFCC, 0.1);
+    }
+  }
+  .required-marker {
+    position: absolute;
+    top: -10px;
+    right: -5px;
+  }
+}
+.form-value {
+  margin-bottom: -8px;
+  margin-top: 10px;
+  text-align: left;
+  font-size: 10px;
+  color: #E5DFCC;
+  width: 100%;
+  opacity: 0.7
+
+}
+label {
+  margin-bottom: -12px;
+}
+.selected {
+  background-color: rgba(#E5DFCC, 0.1);
+}
+span {
+  font-size: 12px;
+}
+pre {
+  background: #2c2c33;
+  border: 1px solid #a8a291;
+  border-radius: 5px;
+  padding: 8px;
+  color: #a8a291;
+  font-size: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
 }
